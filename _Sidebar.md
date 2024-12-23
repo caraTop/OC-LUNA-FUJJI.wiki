@@ -2,6 +2,8 @@
 
 [Home](https://github.com/caraTop/OC-LUNA-FUJJI/wiki)
 
+[Luna Fujji](https://github.com/caraTop/OC-LUNA-FUJJI/wiki/Luna-Fujji)
+
 [Universe backstory](https://github.com/caraTop/OC-LUNA-FUJJI/wiki/Universe-Backstory)
 
 ## Caracteres:
