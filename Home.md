@@ -7,3 +7,6 @@ Almost every page will be devided by the S, so it's harder to get spoilers from 
 ## 1S
 1S containg the starter story of Luna Fujji, how she got her powers, her personality trats, stuff like that. The main theme of this S is demons, and how [Solk](https://github.com/caraTop/OC-LUNA-FUJJI/wiki/Solk) use his powers to make them more powerful.
 
+
+
+**Some insperation on DOMESTIC KANOJO, but there are no same caracter or universe (URL:https://www.crunchyroll.com/pt-br/series/G679D84KY/domestic-girlfriend)**
