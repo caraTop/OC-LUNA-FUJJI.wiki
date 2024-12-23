@@ -9,4 +9,6 @@ Almost every page will be devided by the S, so it's harder to get spoilers from 
 
 
 
+***
+
 **Some insperation on [DOMESTIC KANOJO](https://www.crunchyroll.com/pt-br/series/G679D84KY/domestic-girlfriend), but there are no same caracter or univers**
