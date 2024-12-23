@@ -1,8 +1,6 @@
-## Wiki:
+## Main pages:
 
 [Home](https://github.com/caraTop/OC-LUNA-FUJJI/wiki)
-
-## Main pages:
 
 [Universe backstory](https://github.com/caraTop/OC-LUNA-FUJJI/wiki/Universe-Backstory)
 
