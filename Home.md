@@ -5,5 +5,5 @@ Almost every page will be devided by the S, so it's harder to get spoilers from 
 **This wiki may contain grammar error also, i am not a native inglish speaker.**
 
 ## 1S
-1S containg the starter story of Luna Fujji, how she got her powers, her personality trats, stuff like that. The main theme of this S is demons, and how Solk use his powers to make them more powerful.
+1S containg the starter story of Luna Fujji, how she got her powers, her personality trats, stuff like that. The main theme of this S is demons, and how [Solk](https://github.com/caraTop/OC-LUNA-FUJJI/wiki/Solk) use his powers to make them more powerful.
 
