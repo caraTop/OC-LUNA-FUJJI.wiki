@@ -4,6 +4,8 @@
 
 ## Main pages:
 
+[Universe backstory](https://github.com/caraTop/OC-LUNA-FUJJI/wiki/Universe-Backstory)
+
 ## Caracteres:
 
 [Solk](https://github.com/caraTop/OC-LUNA-FUJJI/wiki/Solk)
